@@ -6,7 +6,7 @@
 * data (persona class to json string)
 * used (Boolean default false)
 
-create command in MYSQL :
+create command in MYSQL:-
 create table persona(
    id INT NOT NULL AUTO_INCREMENT,
    group_name VARCHAR(100) NOT NULL,
