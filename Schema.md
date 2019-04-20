@@ -5,6 +5,19 @@
 * persona_class
 * data (persona class to json string)
 * used (Boolean default false)
+
+create command in MYSQL :
+create table persona(
+   id INT NOT NULL AUTO_INCREMENT,
+   group_name VARCHAR(100) NOT NULL,
+   persona_class VARCHAR(40) NOT NULL,
+   data text NOT NULL, 
+   used boolean default 0 ,
+   PRIMARY KEY ( id )
+);
+
+
+
 ### scenarios
 * id (auto increment)
 * tc_no
