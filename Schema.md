@@ -4,7 +4,7 @@
 * group_name
 * persona_class
 * data (persona class to json string)
-
+* used (Boolean default false)
 ### scenarios
 * id (auto increment)
 * tc_no
