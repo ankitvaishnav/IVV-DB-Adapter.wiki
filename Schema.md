@@ -6,7 +6,7 @@
 * data (persona class to json string)
 * used (Boolean default false)
 
-create command in MYSQL:- <br\>
+create command in MYSQL:-
 create table persona(
    id INT NOT NULL AUTO_INCREMENT,
    group_name VARCHAR(100) NOT NULL,
@@ -24,7 +24,7 @@ create table persona(
 * group_name
 * data (Scenario class to json string)
 
-create command in MYSQL:-<br\>
+create command in MYSQL:-
 create table scenarios(
 id INT NOT NULL AUTO_INCREMENT ,
 tc_no VARCHAR(100) NOT NULL,
