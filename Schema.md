@@ -24,6 +24,14 @@ create table persona(
 * group_name
 * data (Scenario class to json string)
 
+create table scenarios(
+id INT NOT NULL AUTO_INCREMENT ,
+tc_no VARCHAR(100) NOT NULL,
+group_name VARCHAR(100) NOT NULL,
+data text NOT NULL,
+PRIMARY KEY ( id )
+);
+
 ### scenario_tags
 * id (auto increment)
 * scenario_id
